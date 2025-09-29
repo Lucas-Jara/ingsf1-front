@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "name": "John Doe",
+    "dni": "12345678A",
+    "address": "123 Main St, Cityville",
+    "phone": "555-1234",
+    "birthDate": "1990-01-01T00:00:00.000Z",
+    "photoUrl": "https://placehold.co/150"
+  },
+  {
+    "id": "2",
+    "name": "Jane Smith",
+    "dni": "87654321B",
+    "address": "456 Elm St, Townsville",
+    "phone": "555-5678",
+    "birthDate": "1985-05-15T00:00:00.000Z",
+    "photoUrl": "https://placehold.co/150"
+  },
+  {
+    "id": "3",
+    "name": "Alice Johnson",
+    "dni": "11223344C",
+    "address": "789 Oak St, Villageville",
+    "phone": "555-8765",
+    "birthDate": "1992-03-22T00:00:00.000Z",
+    "photoUrl": "https://placehold.co/150"
+  },
+  {
+    "id": "4",
+    "name": "Bob Brown",
+    "dni": "44332211D",
+    "address": "321 Pine St, Hamletville",
+    "phone": "555-4321",
+    "birthDate": "1988-11-30T00:00:00.000Z",
+    "photoUrl": "https://placehold.co/150"
+  },
+  {
+    "id": "5",
+    "name": "Charlie Davis",
+    "dni": "55667788E",
+    "address": "654 Cedar St, Boroughville",
+    "phone": "555-6789",
+    "birthDate": "1995-07-07T00:00:00.000Z",
+    "photoUrl": "https://placehold.co/150"
+  }
+]
